@@ -1,0 +1,4 @@
+nltk==3.9.3
+spacy==3.8.11
+# O modelo do spacy precisa ser instalado separadamente:
+# python -m spacy download pt_core_news_sm
