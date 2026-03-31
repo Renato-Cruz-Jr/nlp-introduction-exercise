@@ -16,7 +16,7 @@ Siga as instruções abaixo para executar o código na sua máquina local (exemp
 
 ### 1. Clonar este repositório
 ```bash
-git clone https://seu-link-do-github-aqui.git
+git clone https://github.com/Renato-Cruz-Jr/nlp-introduction-exercise.git
 cd exercicio_introduction
 ```
 
